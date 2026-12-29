@@ -4,15 +4,15 @@
 	"description" : "Plugin watchdog",
 	"licence" : "AGPL",
 	"author" : "bernard.dandrea",
-	"require" : "4.4",
+	"require" : "4.6",
 	"category" : "monitoring",
 	"hasDependency" : false,
 	"hasOwnDeamon" : false,
 	"maxDependancyInstallTime" : 0,
 	"changelog" : "https://bernard-dandrea.github.io/documentation/jeedom_watchdog/doc/#language#/changelog",
 	"documentation" : "https://bernard-dandrea.github.io/documentation/jeedom_watchdog/doc/#language#/index",
-	"changelog_beta" : "https://bernard-dandrea.github.io/documentation/jeedom_watchdog/doc/#language#/changelog_beta",
-	"documentation_beta" : "https://bernard-dandrea.github.io/documentation/jeedom_watchdog/doc/#language#/index_beta",
+	"changelog_beta" : "https://bernard-dandrea.github.io/documentation/jeedom_watchdog/doc/#language#/changelog",
+	"documentation_beta" : "https://bernard-dandrea.github.io/documentation/jeedom_watchdog/doc/#language#/index",
 	"link" : {
 		"forum":"https://community.jeedom.com/tag/plugin-watchdog"
 	},
