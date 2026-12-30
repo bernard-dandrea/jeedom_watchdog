@@ -1,7 +1,4 @@
 <?php
-
-// Last Modified : 2025/09/04 16:02:27
-
 /* This file is part of Jeedom.
 *
 * Jeedom is free software: you can redistribute it and/or modify
@@ -18,11 +15,6 @@
 * along with Jeedom. If not, see <http://www.gnu.org/licenses/>.
 */
 
-
-// ce programme est une copie du script standard de jeedom pour tester les expressions
-// seul le début a été modifié afin d'initialiser l expression à tester
-
-
 if (!isConnect('admin')) {
   throw new Exception('{{401 - Accès non autorisé}}');
 }
@@ -36,6 +28,7 @@ if (!isConnect('admin')) {
       <span class="input-group-btn">
         <a class="btn btn-default btn-sm cursor tooltips" id="bt_searchInfoCmd" title="{{Rechercher une commande}}"><i class="fas fa-list-alt"></i>
           <a class="btn btn-default btn-sm cursor tooltips" id="bt_selectGenericExpression" title="{{Rechercher un type générique}}"><i class="fas fa-puzzle-piece"></i>
+          </a><a class="btn btn-default btn-sm cursor tooltips" id="bt_searchScenario" title="{{Rechercher un scénario}}"><i class="fas fa-history"></i>
           </a><a class="btn btn-default btn-sm cursor tooltips" id="bt_searchEqLogic" title="{{Rechercher un équipement}}"><i class="fas fa-cube"></i>
           </a><a class="btn btn-sm btn-default btn-success roundedRight" id="bt_testExpression"><i class="fas fa-bolt"></i> {{Exécuter}}</a>
       </span>
@@ -61,9 +54,8 @@ sendVarToJs('expression', $expression);
         document.getElementById('in_testExpression').insertAtCursor(expression)
         jeeFrontEnd.md_expressionTest.testExpression();
       },
-
       testExpression: function() {
-        let expression = document.getElementById('in_testExpression').value
+        let expression = document.getElementById('in_testExpression').value.trim()
         if (expression == '') {
           jeedomUtils.showAlert({
             attachTo: jeeDialog.get('#md_expressionTest', 'dialog'),
@@ -165,6 +157,7 @@ sendVarToJs('expression', $expression);
       }
     })
   })()
+
   testExpression = function(_params) {
 
     var paramsRequired = ['expression']
@@ -185,4 +178,3 @@ sendVarToJs('expression', $expression);
     domUtils.ajax(paramsAJAX)
   }
 </script>
-
